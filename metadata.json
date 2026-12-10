@@ -1,0 +1,6 @@
+{
+  "name": "Ironworks Gym Management System",
+  "description": "Centralized gym administration platform for managing members, trainers, membership plans, fee payments, attendance, and workout plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
